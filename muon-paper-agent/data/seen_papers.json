@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-09-30T16:17:52.238435Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-01T16:15:32.563993Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-11-28T17:06:55.123210Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-11-29T17:14:21.566876Z"
     }
   ],
   "papers": {
@@ -12016,12 +12016,26 @@
       "relevance_score": 4.0,
       "title": "Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models"
     },
+    "2611.34734v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566825Z",
+      "link": "http://arxiv.org/abs/2611.34734v1",
+      "relevance_score": 3.5,
+      "title": "From NP-Hardness to Exact Tractability Through Sample Abundance"
+    },
     "2611.34746v1": {
       "category": "Muon-Adjacent Theory",
       "last_sent_at": "2026-11-27T17:08:13.487523Z",
       "link": "http://arxiv.org/abs/2611.34746v1",
       "relevance_score": 4.5,
       "title": "BRIAR: Martingale Belief Smoothing on Bifurcation-Guided Reasoning Trees"
+    },
+    "2611.34754v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566875Z",
+      "link": "http://arxiv.org/abs/2611.34754v1",
+      "relevance_score": 2.0,
+      "title": "AutoRSP: An AI Agent for Radar Sensing Pipeline Design"
     },
     "2611.34760v1": {
       "category": "Not Relevant",
@@ -12036,6 +12050,27 @@
       "link": "http://arxiv.org/abs/2611.34770v1",
       "relevance_score": 5.0,
       "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
+    },
+    "2611.34776v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566873Z",
+      "link": "http://arxiv.org/abs/2611.34776v1",
+      "relevance_score": 2.0,
+      "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity"
+    },
+    "2611.34779v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566871Z",
+      "link": "http://arxiv.org/abs/2611.34779v1",
+      "relevance_score": 2.0,
+      "title": "Adaptive Reliability Reserves for Residential Battery Fleets"
+    },
+    "2611.34805v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566867Z",
+      "link": "http://arxiv.org/abs/2611.34805v1",
+      "relevance_score": 2.0,
+      "title": "Barron Smoothness for Layers in Deep Neural Networks"
     },
     "2611.34810v1": {
       "category": "Not Relevant",
@@ -12072,12 +12107,47 @@
       "relevance_score": 7.5,
       "title": "Repairing the Trustworthiness of Distilled Language Models"
     },
+    "2611.34877v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566866Z",
+      "link": "http://arxiv.org/abs/2611.34877v1",
+      "relevance_score": 2.0,
+      "title": "Towards Closing the Performance Gap in Cross-Modal Place Recognition"
+    },
+    "2611.34894v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566864Z",
+      "link": "http://arxiv.org/abs/2611.34894v1",
+      "relevance_score": 2.0,
+      "title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video"
+    },
+    "2611.34907v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566861Z",
+      "link": "http://arxiv.org/abs/2611.34907v1",
+      "relevance_score": 2.0,
+      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation"
+    },
+    "2611.34912v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566858Z",
+      "link": "http://arxiv.org/abs/2611.34912v1",
+      "relevance_score": 2.0,
+      "title": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE"
+    },
     "2611.34923v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-11-27T17:08:13.487509Z",
       "link": "http://arxiv.org/abs/2611.34923v1",
       "relevance_score": 5.0,
       "title": "Mixture-of-Loops Transformer"
+    },
+    "2611.34936v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-29T17:14:21.566833Z",
+      "link": "http://arxiv.org/abs/2611.34936v1",
+      "relevance_score": 2.0,
+      "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses"
     },
     "2611.34942v1": {
       "category": "Not Relevant",
