@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-01T16:15:32.563993Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-02T16:15:20.495042Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-11-29T17:14:21.566876Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-11-30T17:08:11.917524Z"
     }
   ],
   "papers": {
@@ -989,6 +989,13 @@
       "last_sent_at": "2026-06-10T17:13:37.910199Z",
       "link": "http://arxiv.org/abs/2606.10406v1",
       "relevance_score": 11.5,
+      "title": "FOGO: Forgetting-aware Orthogonalization Optimizer"
+    },
+    "2606.10406v2": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-11-30T17:08:11.917486Z",
+      "link": "http://arxiv.org/abs/2606.10406v2",
+      "relevance_score": 12.5,
       "title": "FOGO: Forgetting-aware Orthogonalization Optimizer"
     },
     "2606.10469v1": {
@@ -12155,6 +12162,69 @@
       "link": "http://arxiv.org/abs/2611.34942v1",
       "relevance_score": 4.5,
       "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning"
+    },
+    "2611.36889v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-30T17:08:11.917500Z",
+      "link": "http://arxiv.org/abs/2611.36889v1",
+      "relevance_score": 6.5,
+      "title": "On the Dissociation of Order and Identity in Number Manifold Representations"
+    },
+    "2611.37614v1": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-11-30T17:08:11.917506Z",
+      "link": "http://arxiv.org/abs/2611.37614v1",
+      "relevance_score": 6.0,
+      "title": "Structured Token Statistics Transformer: Linear-Time Attention via Tighter Coding-Rate Bounds"
+    },
+    "2611.37711v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-30T17:08:11.917503Z",
+      "link": "http://arxiv.org/abs/2611.37711v1",
+      "relevance_score": 6.0,
+      "title": "SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation"
+    },
+    "2611.37719v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-30T17:08:11.917522Z",
+      "link": "http://arxiv.org/abs/2611.37719v1",
+      "relevance_score": 4.0,
+      "title": "MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption"
+    },
+    "2611.37751v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-30T17:08:11.917519Z",
+      "link": "http://arxiv.org/abs/2611.37751v1",
+      "relevance_score": 4.0,
+      "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures"
+    },
+    "2611.37792v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-30T17:08:11.917516Z",
+      "link": "http://arxiv.org/abs/2611.37792v1",
+      "relevance_score": 4.0,
+      "title": "Beyond a single frame: multi-frame reflection removal"
+    },
+    "2611.37838v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-11-30T17:08:11.917497Z",
+      "link": "http://arxiv.org/abs/2611.37838v1",
+      "relevance_score": 7.5,
+      "title": "GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression"
+    },
+    "2611.37942v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-30T17:08:11.917510Z",
+      "link": "http://arxiv.org/abs/2611.37942v1",
+      "relevance_score": 4.0,
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090"
+    },
+    "2611.37952v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-11-30T17:08:11.917508Z",
+      "link": "http://arxiv.org/abs/2611.37952v1",
+      "relevance_score": 4.0,
+      "title": "Native Position Reindexing for Sparse Attention"
     }
   }
 }
