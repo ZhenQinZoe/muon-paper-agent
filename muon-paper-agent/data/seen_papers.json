@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-02T16:15:20.495042Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-03T17:23:12.181407Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-11-30T17:08:11.917524Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-01T17:10:56.168889Z"
     }
   ],
   "papers": {
@@ -12225,6 +12225,76 @@
       "link": "http://arxiv.org/abs/2611.37952v1",
       "relevance_score": 4.0,
       "title": "Native Position Reindexing for Sparse Attention"
+    },
+    "2611.39929v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-01T17:10:56.168862Z",
+      "link": "http://arxiv.org/abs/2611.39929v1",
+      "relevance_score": 22.0,
+      "title": "Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections"
+    },
+    "2611.40797v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-01T17:10:56.168876Z",
+      "link": "http://arxiv.org/abs/2611.40797v1",
+      "relevance_score": 6.5,
+      "title": "Exceeding Structural Pruning for Diffusion Transformers without Training"
+    },
+    "2611.40824v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-01T17:10:56.168875Z",
+      "link": "http://arxiv.org/abs/2611.40824v1",
+      "relevance_score": 7.0,
+      "title": "Klein Neural Networks++"
+    },
+    "2611.41666v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-01T17:10:56.168884Z",
+      "link": "http://arxiv.org/abs/2611.41666v1",
+      "relevance_score": 5.5,
+      "title": "Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study"
+    },
+    "2611.41720v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-01T17:10:56.168880Z",
+      "link": "http://arxiv.org/abs/2611.41720v1",
+      "relevance_score": 5.5,
+      "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models"
+    },
+    "2611.41771v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-01T17:10:56.168888Z",
+      "link": "http://arxiv.org/abs/2611.41771v1",
+      "relevance_score": 5.0,
+      "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model"
+    },
+    "2611.41777v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-01T17:10:56.168878Z",
+      "link": "http://arxiv.org/abs/2611.41777v1",
+      "relevance_score": 5.5,
+      "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs"
+    },
+    "2611.41781v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-01T17:10:56.168873Z",
+      "link": "http://arxiv.org/abs/2611.41781v1",
+      "relevance_score": 11.5,
+      "title": "Scaling Mixture-of-Experts Image Generators with Better Representations"
+    },
+    "2611.41905v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-01T17:10:56.168886Z",
+      "link": "http://arxiv.org/abs/2611.41905v1",
+      "relevance_score": 5.0,
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction"
+    },
+    "2611.41906v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-01T17:10:56.168870Z",
+      "link": "http://arxiv.org/abs/2611.41906v1",
+      "relevance_score": 18.0,
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD"
     }
   }
 }
