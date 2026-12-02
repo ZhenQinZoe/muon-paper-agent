@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-03T17:23:12.181407Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-04T17:29:49.236445Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-01T17:10:56.168889Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-02T17:09:54.483938Z"
     }
   ],
   "papers": {
@@ -12295,6 +12295,76 @@
       "link": "http://arxiv.org/abs/2611.41906v1",
       "relevance_score": 18.0,
       "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD"
+    },
+    "2612.00416v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483918Z",
+      "link": "http://arxiv.org/abs/2612.00416v1",
+      "relevance_score": 9.0,
+      "title": "Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?"
+    },
+    "2612.01316v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-02T17:09:54.483908Z",
+      "link": "http://arxiv.org/abs/2612.01316v1",
+      "relevance_score": 13.0,
+      "title": "Spectral Control for LatentMoE"
+    },
+    "2612.01389v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483926Z",
+      "link": "http://arxiv.org/abs/2612.01389v1",
+      "relevance_score": 7.0,
+      "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization"
+    },
+    "2612.01487v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483935Z",
+      "link": "http://arxiv.org/abs/2612.01487v1",
+      "relevance_score": 6.5,
+      "title": "Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video with State Space Models"
+    },
+    "2612.01558v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483932Z",
+      "link": "http://arxiv.org/abs/2612.01558v1",
+      "relevance_score": 6.5,
+      "title": "Paintscope: Every Layer Holds a Picture"
+    },
+    "2612.01594v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483928Z",
+      "link": "http://arxiv.org/abs/2612.01594v1",
+      "relevance_score": 6.5,
+      "title": "Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants"
+    },
+    "2612.02234v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483924Z",
+      "link": "http://arxiv.org/abs/2612.02234v1",
+      "relevance_score": 7.0,
+      "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration"
+    },
+    "2612.02328v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483936Z",
+      "link": "http://arxiv.org/abs/2612.02328v1",
+      "relevance_score": 6.0,
+      "title": "Elastic Coding: Robust Maximal Coding Rate Reduction under Label Noise"
+    },
+    "2612.02440v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483922Z",
+      "link": "http://arxiv.org/abs/2612.02440v1",
+      "relevance_score": 7.0,
+      "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning"
+    },
+    "2612.02443v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-02T17:09:54.483920Z",
+      "link": "http://arxiv.org/abs/2612.02443v1",
+      "relevance_score": 7.0,
+      "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild"
     }
   }
 }
