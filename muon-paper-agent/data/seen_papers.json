@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-04T17:29:49.236445Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-05T16:16:56.345907Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-02T17:09:54.483938Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-03T17:10:36.269506Z"
     }
   ],
   "papers": {
@@ -12365,6 +12365,76 @@
       "link": "http://arxiv.org/abs/2612.02443v1",
       "relevance_score": 7.0,
       "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild"
+    },
+    "2612.03000v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-03T17:10:36.269470Z",
+      "link": "http://arxiv.org/abs/2612.03000v1",
+      "relevance_score": 13.5,
+      "title": "TorchTangents: An Accessible Bridge for Architecture-Preconditioned Optimizers"
+    },
+    "2612.03825v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269488Z",
+      "link": "http://arxiv.org/abs/2612.03825v1",
+      "relevance_score": 6.5,
+      "title": "Where to spend scene tokens in 3D large multimodal models"
+    },
+    "2612.04098v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269485Z",
+      "link": "http://arxiv.org/abs/2612.04098v1",
+      "relevance_score": 6.5,
+      "title": "U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting"
+    },
+    "2612.04174v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269504Z",
+      "link": "http://arxiv.org/abs/2612.04174v1",
+      "relevance_score": 5.0,
+      "title": "Fast and Adaptive Visual Memory for Video and World Models"
+    },
+    "2612.04228v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269498Z",
+      "link": "http://arxiv.org/abs/2612.04228v1",
+      "relevance_score": 5.5,
+      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression"
+    },
+    "2612.04263v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269494Z",
+      "link": "http://arxiv.org/abs/2612.04263v1",
+      "relevance_score": 5.5,
+      "title": "SparkStreamer: A unified acceleration framework for streaming audio-visual generation"
+    },
+    "2612.04275v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269492Z",
+      "link": "http://arxiv.org/abs/2612.04275v1",
+      "relevance_score": 5.5,
+      "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization"
+    },
+    "2612.04334v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-03T17:10:36.269481Z",
+      "link": "http://arxiv.org/abs/2612.04334v1",
+      "relevance_score": 9.5,
+      "title": "Native Autoregressive Few-step Video Diffusion Model"
+    },
+    "2612.04336v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269490Z",
+      "link": "http://arxiv.org/abs/2612.04336v1",
+      "relevance_score": 5.5,
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning"
+    },
+    "2612.04356v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-03T17:10:36.269501Z",
+      "link": "http://arxiv.org/abs/2612.04356v1",
+      "relevance_score": 5.0,
+      "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction"
     }
   }
 }
