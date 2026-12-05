@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-06T16:16:56.954909Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-07T16:16:47.790527Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-04T17:08:24.183452Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-05T17:06:57.761466Z"
     }
   ],
   "papers": {
@@ -12436,6 +12436,20 @@
       "relevance_score": 5.0,
       "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction"
     },
+    "2612.05552v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761464Z",
+      "link": "http://arxiv.org/abs/2612.05552v1",
+      "relevance_score": 4.0,
+      "title": "Instance-Annotated Pseudo-Neuron Image Synthesis via GAN-Diffusion model for Superior Instance Segmentation"
+    },
+    "2612.05572v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761462Z",
+      "link": "http://arxiv.org/abs/2612.05572v1",
+      "relevance_score": 4.0,
+      "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs"
+    },
     "2612.05638v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-04T17:08:24.183432Z",
@@ -12443,12 +12457,68 @@
       "relevance_score": 6.5,
       "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit"
     },
+    "2612.05716v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761459Z",
+      "link": "http://arxiv.org/abs/2612.05716v1",
+      "relevance_score": 4.0,
+      "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization"
+    },
+    "2612.05766v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761446Z",
+      "link": "http://arxiv.org/abs/2612.05766v1",
+      "relevance_score": 4.5,
+      "title": "Multi-Camera for Multi-Illuminant White Balance"
+    },
+    "2612.05821v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761454Z",
+      "link": "http://arxiv.org/abs/2612.05821v1",
+      "relevance_score": 4.0,
+      "title": "KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization"
+    },
+    "2612.05971v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761451Z",
+      "link": "http://arxiv.org/abs/2612.05971v1",
+      "relevance_score": 4.0,
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation"
+    },
+    "2612.06029v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761448Z",
+      "link": "http://arxiv.org/abs/2612.06029v1",
+      "relevance_score": 4.0,
+      "title": "Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs"
+    },
+    "2612.06114v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761440Z",
+      "link": "http://arxiv.org/abs/2612.06114v1",
+      "relevance_score": 5.0,
+      "title": "Emergent Symbols or Reasoning Shortcuts?"
+    },
+    "2612.06134v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761429Z",
+      "link": "http://arxiv.org/abs/2612.06134v1",
+      "relevance_score": 5.0,
+      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery"
+    },
     "2612.06161v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-04T17:08:24.183450Z",
       "link": "http://arxiv.org/abs/2612.06161v1",
       "relevance_score": 5.5,
       "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research"
+    },
+    "2612.06162v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-05T17:06:57.761443Z",
+      "link": "http://arxiv.org/abs/2612.06162v1",
+      "relevance_score": 4.5,
+      "title": "E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search"
     },
     "2612.06175v1": {
       "category": "Muon-Adjacent Experiments",
