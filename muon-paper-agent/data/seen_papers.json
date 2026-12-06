@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-07T16:16:47.790527Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-08T16:17:50.901617Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-05T17:06:57.761466Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-06T17:07:02.333808Z"
     }
   ],
   "papers": {
@@ -12435,6 +12435,76 @@
       "link": "http://arxiv.org/abs/2612.04356v1",
       "relevance_score": 5.0,
       "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction"
+    },
+    "2612.05215v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333806Z",
+      "link": "http://arxiv.org/abs/2612.05215v1",
+      "relevance_score": 4.0,
+      "title": "GaussPilot: Querying Gaussian Futures for End-to-End Autonomous Driving"
+    },
+    "2612.05239v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333804Z",
+      "link": "http://arxiv.org/abs/2612.05239v1",
+      "relevance_score": 4.0,
+      "title": "Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification"
+    },
+    "2612.05245v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333802Z",
+      "link": "http://arxiv.org/abs/2612.05245v1",
+      "relevance_score": 4.0,
+      "title": "Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training"
+    },
+    "2612.05275v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333797Z",
+      "link": "http://arxiv.org/abs/2612.05275v1",
+      "relevance_score": 4.0,
+      "title": "Continual Concept Erasure and Restoration of Diffusion Models"
+    },
+    "2612.05322v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333795Z",
+      "link": "http://arxiv.org/abs/2612.05322v1",
+      "relevance_score": 4.0,
+      "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference"
+    },
+    "2612.05330v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333793Z",
+      "link": "http://arxiv.org/abs/2612.05330v1",
+      "relevance_score": 4.0,
+      "title": "Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs"
+    },
+    "2612.05412v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333790Z",
+      "link": "http://arxiv.org/abs/2612.05412v1",
+      "relevance_score": 4.0,
+      "title": "When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents"
+    },
+    "2612.05472v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333788Z",
+      "link": "http://arxiv.org/abs/2612.05472v1",
+      "relevance_score": 4.0,
+      "title": "Reading Point Tracks from Frozen Video Diffusion Transformers"
+    },
+    "2612.05489v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333786Z",
+      "link": "http://arxiv.org/abs/2612.05489v1",
+      "relevance_score": 4.0,
+      "title": "Padding Picks a Corner: Understanding and Mitigating the Corner Sink in Hierarchical Vision Transformers"
+    },
+    "2612.05508v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-06T17:07:02.333778Z",
+      "link": "http://arxiv.org/abs/2612.05508v1",
+      "relevance_score": 4.0,
+      "title": "StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs"
     },
     "2612.05552v1": {
       "category": "Not Relevant",
