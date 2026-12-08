@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-09T16:15:15.907963Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-10T16:14:48.627405Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-07T17:11:27.462273Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-08T17:08:14.966174Z"
     }
   ],
   "papers": {
@@ -7585,6 +7585,13 @@
       "relevance_score": 17.5,
       "title": "NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers"
     },
+    "2609.27735v4": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-08T17:08:14.966158Z",
+      "link": "http://arxiv.org/abs/2609.27735v4",
+      "relevance_score": 17.5,
+      "title": "NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers"
+    },
     "2609.28029v1": {
       "category": "Muon-Adjacent Theory",
       "last_sent_at": "2026-09-24T16:16:37.578570Z",
@@ -12715,6 +12722,69 @@
       "link": "http://arxiv.org/abs/2612.07926v1",
       "relevance_score": 4.0,
       "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization"
+    },
+    "2612.08388v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-08T17:08:14.966160Z",
+      "link": "http://arxiv.org/abs/2612.08388v1",
+      "relevance_score": 17.0,
+      "title": "Muon can fail silently on small blocks"
+    },
+    "2612.10655v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-08T17:08:14.966173Z",
+      "link": "http://arxiv.org/abs/2612.10655v1",
+      "relevance_score": 6.5,
+      "title": "SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting"
+    },
+    "2612.10796v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-08T17:08:14.966171Z",
+      "link": "http://arxiv.org/abs/2612.10796v1",
+      "relevance_score": 6.5,
+      "title": "UniScene: A Unified Generative Scene Model for Jointly Predicting Appearance, Geometry, and Semantics from Sparse Views"
+    },
+    "2612.10927v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-08T17:08:14.966151Z",
+      "link": "http://arxiv.org/abs/2612.10927v1",
+      "relevance_score": 20.0,
+      "title": "When Momentum Becomes Stale: Avoidable Forgetting in Muon at Language Model Data Switches"
+    },
+    "2612.11244v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-08T17:08:14.966164Z",
+      "link": "http://arxiv.org/abs/2612.11244v1",
+      "relevance_score": 8.5,
+      "title": "Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention"
+    },
+    "2612.11389v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-08T17:08:14.966169Z",
+      "link": "http://arxiv.org/abs/2612.11389v1",
+      "relevance_score": 6.5,
+      "title": "Just Point Transformers"
+    },
+    "2612.11563v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-08T17:08:14.966161Z",
+      "link": "http://arxiv.org/abs/2612.11563v1",
+      "relevance_score": 16.5,
+      "title": "LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams"
+    },
+    "2612.11640v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-08T17:08:14.966163Z",
+      "link": "http://arxiv.org/abs/2612.11640v1",
+      "relevance_score": 9.0,
+      "title": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks"
+    },
+    "2612.11657v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-08T17:08:14.966166Z",
+      "link": "http://arxiv.org/abs/2612.11657v1",
+      "relevance_score": 7.0,
+      "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule"
     }
   }
 }
