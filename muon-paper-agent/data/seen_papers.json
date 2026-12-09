@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-10T16:14:48.627405Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-11T16:15:37.792755Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-08T17:08:14.966174Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-09T17:08:38.234106Z"
     }
   ],
   "papers": {
@@ -12785,6 +12785,76 @@
       "link": "http://arxiv.org/abs/2612.11657v1",
       "relevance_score": 7.0,
       "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule"
+    },
+    "2612.12284v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234084Z",
+      "link": "http://arxiv.org/abs/2612.12284v1",
+      "relevance_score": 9.0,
+      "title": "The Nature of Optimization in Deep Learning"
+    },
+    "2612.12461v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234072Z",
+      "link": "http://arxiv.org/abs/2612.12461v1",
+      "relevance_score": 10.5,
+      "title": "Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models"
+    },
+    "2612.12678v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234091Z",
+      "link": "http://arxiv.org/abs/2612.12678v1",
+      "relevance_score": 6.5,
+      "title": "Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction"
+    },
+    "2612.12846v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234088Z",
+      "link": "http://arxiv.org/abs/2612.12846v1",
+      "relevance_score": 6.5,
+      "title": "TopoLearner: Topological Continual Learning for Large Language Models"
+    },
+    "2612.12890v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234087Z",
+      "link": "http://arxiv.org/abs/2612.12890v1",
+      "relevance_score": 6.5,
+      "title": "GG4D: Geometry-Guided Dynamic Novel-View Synthesis"
+    },
+    "2612.13518v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234104Z",
+      "link": "http://arxiv.org/abs/2612.13518v1",
+      "relevance_score": 5.0,
+      "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams"
+    },
+    "2612.13531v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234095Z",
+      "link": "http://arxiv.org/abs/2612.13531v1",
+      "relevance_score": 5.5,
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse"
+    },
+    "2612.13552v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234093Z",
+      "link": "http://arxiv.org/abs/2612.13552v1",
+      "relevance_score": 5.5,
+      "title": "Training Language Models to Orchestrate Their Own Exploration"
+    },
+    "2612.13634v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234103Z",
+      "link": "http://arxiv.org/abs/2612.13634v1",
+      "relevance_score": 5.0,
+      "title": "Noise Schedule Tuning for Flow Matching"
+    },
+    "2612.13697v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-09T17:08:38.234100Z",
+      "link": "http://arxiv.org/abs/2612.13697v1",
+      "relevance_score": 5.0,
+      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning"
     }
   }
 }
