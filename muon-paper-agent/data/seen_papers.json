@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-12T16:15:57.729383Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-13T16:16:47.471268Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-10T17:09:25.128678Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-11T17:09:25.807847Z"
     }
   ],
   "papers": {
@@ -12800,6 +12800,13 @@
       "relevance_score": 9.0,
       "title": "The Nature of Optimization in Deep Learning"
     },
+    "2612.12284v3": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-12-11T17:09:25.807822Z",
+      "link": "http://arxiv.org/abs/2612.12284v3",
+      "relevance_score": 11.0,
+      "title": "The Nature of Optimization in Deep Learning"
+    },
     "2612.12461v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-09T17:08:38.234072Z",
@@ -12925,6 +12932,69 @@
       "link": "http://arxiv.org/abs/2612.15467v1",
       "relevance_score": 7.0,
       "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design"
+    },
+    "2612.16489v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-11T17:09:25.807832Z",
+      "link": "http://arxiv.org/abs/2612.16489v1",
+      "relevance_score": 7.5,
+      "title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor"
+    },
+    "2612.16676v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-11T17:09:25.807830Z",
+      "link": "http://arxiv.org/abs/2612.16676v1",
+      "relevance_score": 7.5,
+      "title": "TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting"
+    },
+    "2612.16687v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-11T17:09:25.807843Z",
+      "link": "http://arxiv.org/abs/2612.16687v1",
+      "relevance_score": 6.5,
+      "title": "Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting"
+    },
+    "2612.16710v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-11T17:09:25.807827Z",
+      "link": "http://arxiv.org/abs/2612.16710v1",
+      "relevance_score": 9.0,
+      "title": "Marc: Compressing Residuals While Preserving Weighted Residual Energy"
+    },
+    "2612.16785v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-11T17:09:25.807811Z",
+      "link": "http://arxiv.org/abs/2612.16785v1",
+      "relevance_score": 12.5,
+      "title": "Optimizer State as Implicit Protection Against Catastrophic Forgetting"
+    },
+    "2612.17053v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-11T17:09:25.807846Z",
+      "link": "http://arxiv.org/abs/2612.17053v1",
+      "relevance_score": 6.0,
+      "title": "Reduced order modeling of parameterized problems with discontinuities via spline-based learning"
+    },
+    "2612.17189v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-11T17:09:25.807840Z",
+      "link": "http://arxiv.org/abs/2612.17189v1",
+      "relevance_score": 7.0,
+      "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models"
+    },
+    "2612.17260v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-11T17:09:25.807825Z",
+      "link": "http://arxiv.org/abs/2612.17260v1",
+      "relevance_score": 9.5,
+      "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training"
+    },
+    "2612.17346v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-11T17:09:25.807835Z",
+      "link": "http://arxiv.org/abs/2612.17346v1",
+      "relevance_score": 7.0,
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion"
     }
   }
 }
