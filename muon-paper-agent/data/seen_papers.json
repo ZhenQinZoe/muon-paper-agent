@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-13T16:16:47.471268Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-14T16:14:55.954940Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-11T17:09:25.807847Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-12T17:08:08.619818Z"
     }
   ],
   "papers": {
@@ -12968,6 +12968,41 @@
       "relevance_score": 12.5,
       "title": "Optimizer State as Implicit Protection Against Catastrophic Forgetting"
     },
+    "2612.16864v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619816Z",
+      "link": "http://arxiv.org/abs/2612.16864v1",
+      "relevance_score": 4.0,
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention"
+    },
+    "2612.16925v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619814Z",
+      "link": "http://arxiv.org/abs/2612.16925v1",
+      "relevance_score": 4.0,
+      "title": "Accessible History, Execution Strategy, and Training Energy of Recurrent Attention"
+    },
+    "2612.16942v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619802Z",
+      "link": "http://arxiv.org/abs/2612.16942v1",
+      "relevance_score": 5.0,
+      "title": "Propagation of chaos for normalized Gaussian attention: noncompact laws and joint limits"
+    },
+    "2612.16963v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619812Z",
+      "link": "http://arxiv.org/abs/2612.16963v1",
+      "relevance_score": 4.0,
+      "title": "MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding"
+    },
+    "2612.16984v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619808Z",
+      "link": "http://arxiv.org/abs/2612.16984v1",
+      "relevance_score": 4.0,
+      "title": "Can Coding Agents Build Search Engines?"
+    },
     "2612.17053v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-11T17:09:25.807846Z",
@@ -12975,12 +13010,47 @@
       "relevance_score": 6.0,
       "title": "Reduced order modeling of parameterized problems with discontinuities via spline-based learning"
     },
+    "2612.17088v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619806Z",
+      "link": "http://arxiv.org/abs/2612.17088v1",
+      "relevance_score": 4.0,
+      "title": "Coarse Learning in Markov Decision Problems"
+    },
+    "2612.17179v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619800Z",
+      "link": "http://arxiv.org/abs/2612.17179v1",
+      "relevance_score": 5.0,
+      "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking"
+    },
     "2612.17189v1": {
       "category": "Muon-Adjacent Theory+Experiments",
       "last_sent_at": "2026-12-11T17:09:25.807840Z",
       "link": "http://arxiv.org/abs/2612.17189v1",
       "relevance_score": 7.0,
       "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models"
+    },
+    "2612.17228v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619799Z",
+      "link": "http://arxiv.org/abs/2612.17228v1",
+      "relevance_score": 5.0,
+      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems"
+    },
+    "2612.17232v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619788Z",
+      "link": "http://arxiv.org/abs/2612.17232v1",
+      "relevance_score": 5.0,
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices"
+    },
+    "2612.17240v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-12T17:08:08.619804Z",
+      "link": "http://arxiv.org/abs/2612.17240v1",
+      "relevance_score": 4.5,
+      "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents"
     },
     "2612.17260v1": {
       "category": "Muon-Adjacent Theory+Experiments",
