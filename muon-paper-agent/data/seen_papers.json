@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-14T16:14:55.954940Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-15T16:14:56.098574Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-12T17:08:08.619818Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-13T17:12:23.085416Z"
     }
   ],
   "papers": {
@@ -12933,12 +12933,75 @@
       "relevance_score": 7.0,
       "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design"
     },
+    "2612.16055v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085414Z",
+      "link": "http://arxiv.org/abs/2612.16055v1",
+      "relevance_score": 4.0,
+      "title": "CanonSparse: Replaying Sparse Computation Patterns for Efficient Long-Context Reinforcement Learning"
+    },
+    "2612.16058v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085413Z",
+      "link": "http://arxiv.org/abs/2612.16058v1",
+      "relevance_score": 4.0,
+      "title": "Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs"
+    },
+    "2612.16212v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085410Z",
+      "link": "http://arxiv.org/abs/2612.16212v1",
+      "relevance_score": 4.0,
+      "title": "IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets"
+    },
+    "2612.16421v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085406Z",
+      "link": "http://arxiv.org/abs/2612.16421v1",
+      "relevance_score": 4.0,
+      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents"
+    },
+    "2612.16482v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085405Z",
+      "link": "http://arxiv.org/abs/2612.16482v1",
+      "relevance_score": 4.0,
+      "title": "Causal Decomposition of Loyalty Expression and Concealment in Language Models"
+    },
     "2612.16489v1": {
       "category": "Muon-Adjacent Theory+Experiments",
       "last_sent_at": "2026-12-11T17:09:25.807832Z",
       "link": "http://arxiv.org/abs/2612.16489v1",
       "relevance_score": 7.5,
       "title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor"
+    },
+    "2612.16498v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085402Z",
+      "link": "http://arxiv.org/abs/2612.16498v1",
+      "relevance_score": 4.0,
+      "title": "Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation"
+    },
+    "2612.16588v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085400Z",
+      "link": "http://arxiv.org/abs/2612.16588v1",
+      "relevance_score": 4.0,
+      "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video"
+    },
+    "2612.16608v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085399Z",
+      "link": "http://arxiv.org/abs/2612.16608v1",
+      "relevance_score": 4.0,
+      "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA"
+    },
+    "2612.16660v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085397Z",
+      "link": "http://arxiv.org/abs/2612.16660v1",
+      "relevance_score": 4.0,
+      "title": "Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance"
     },
     "2612.16676v1": {
       "category": "Not Relevant",
@@ -12960,6 +13023,13 @@
       "link": "http://arxiv.org/abs/2612.16710v1",
       "relevance_score": 9.0,
       "title": "Marc: Compressing Residuals While Preserving Weighted Residual Energy"
+    },
+    "2612.16722v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-13T17:12:23.085388Z",
+      "link": "http://arxiv.org/abs/2612.16722v1",
+      "relevance_score": 4.0,
+      "title": "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement"
     },
     "2612.16785v1": {
       "category": "Muon-Adjacent Theory+Experiments",
