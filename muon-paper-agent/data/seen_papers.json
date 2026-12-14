@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-15T16:14:56.098574Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-16T16:14:53.337037Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-13T17:12:23.085416Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-14T17:09:51.618975Z"
     }
   ],
   "papers": {
@@ -13135,6 +13135,76 @@
       "link": "http://arxiv.org/abs/2612.17346v1",
       "relevance_score": 7.0,
       "title": "Code as Pixels: Language Model Programs for Better Image Diffusion"
+    },
+    "2612.17593v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-14T17:09:51.618972Z",
+      "link": "http://arxiv.org/abs/2612.17593v1",
+      "relevance_score": 5.5,
+      "title": "Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy"
+    },
+    "2612.17944v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-14T17:09:51.618955Z",
+      "link": "http://arxiv.org/abs/2612.17944v1",
+      "relevance_score": 10.5,
+      "title": "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective"
+    },
+    "2612.18087v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-14T17:09:51.618971Z",
+      "link": "http://arxiv.org/abs/2612.18087v1",
+      "relevance_score": 5.5,
+      "title": "LoRA Rank Allocation from a Searched Mixture of Three Layer Signals Gives No Gain over Uniform Rank: A Controlled Study"
+    },
+    "2612.18138v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-14T17:09:51.618967Z",
+      "link": "http://arxiv.org/abs/2612.18138v1",
+      "relevance_score": 5.5,
+      "title": "Budget-Constrained Pruning through a Bilevel Continuous Relaxation"
+    },
+    "2612.18211v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-14T17:09:51.618966Z",
+      "link": "http://arxiv.org/abs/2612.18211v1",
+      "relevance_score": 5.5,
+      "title": "ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes"
+    },
+    "2612.18394v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-14T17:09:51.618964Z",
+      "link": "http://arxiv.org/abs/2612.18394v1",
+      "relevance_score": 6.5,
+      "title": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection"
+    },
+    "2612.18609v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-14T17:09:51.618962Z",
+      "link": "http://arxiv.org/abs/2612.18609v1",
+      "relevance_score": 6.5,
+      "title": "Decoding JEPAs in Ultrasound Imaging"
+    },
+    "2612.18616v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-14T17:09:51.618961Z",
+      "link": "http://arxiv.org/abs/2612.18616v1",
+      "relevance_score": 6.5,
+      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs"
+    },
+    "2612.18731v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-14T17:09:51.618965Z",
+      "link": "http://arxiv.org/abs/2612.18731v1",
+      "relevance_score": 5.5,
+      "title": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing"
+    },
+    "2612.18861v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-14T17:09:51.618974Z",
+      "link": "http://arxiv.org/abs/2612.18861v1",
+      "relevance_score": 4.5,
+      "title": "Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding"
     }
   }
 }
