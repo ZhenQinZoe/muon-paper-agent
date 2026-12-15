@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-16T16:14:53.337037Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-17T16:12:52.664917Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-14T17:09:51.618975Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-15T17:12:41.901154Z"
     }
   ],
   "papers": {
@@ -13205,6 +13205,76 @@
       "link": "http://arxiv.org/abs/2612.18861v1",
       "relevance_score": 4.5,
       "title": "Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding"
+    },
+    "2612.21728v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901132Z",
+      "link": "http://arxiv.org/abs/2612.21728v1",
+      "relevance_score": 6.5,
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models"
+    },
+    "2612.22227v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901122Z",
+      "link": "http://arxiv.org/abs/2612.22227v1",
+      "relevance_score": 6.5,
+      "title": "GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction"
+    },
+    "2612.22376v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901140Z",
+      "link": "http://arxiv.org/abs/2612.22376v1",
+      "relevance_score": 5.5,
+      "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification"
+    },
+    "2612.22613v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901153Z",
+      "link": "http://arxiv.org/abs/2612.22613v1",
+      "relevance_score": 5.0,
+      "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving"
+    },
+    "2612.22625v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901151Z",
+      "link": "http://arxiv.org/abs/2612.22625v1",
+      "relevance_score": 5.0,
+      "title": "BCA: Bidirectional Causal Attention"
+    },
+    "2612.22649v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901149Z",
+      "link": "http://arxiv.org/abs/2612.22649v1",
+      "relevance_score": 5.0,
+      "title": "ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces"
+    },
+    "2612.22658v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901144Z",
+      "link": "http://arxiv.org/abs/2612.22658v1",
+      "relevance_score": 5.0,
+      "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation"
+    },
+    "2612.22716v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901137Z",
+      "link": "http://arxiv.org/abs/2612.22716v1",
+      "relevance_score": 5.5,
+      "title": "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems"
+    },
+    "2612.22742v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901142Z",
+      "link": "http://arxiv.org/abs/2612.22742v1",
+      "relevance_score": 5.0,
+      "title": "HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining"
+    },
+    "2612.22802v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-15T17:12:41.901135Z",
+      "link": "http://arxiv.org/abs/2612.22802v1",
+      "relevance_score": 5.5,
+      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents"
     }
   }
 }
