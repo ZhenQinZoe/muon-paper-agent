@@ -1,53 +1,51 @@
 # Daily Muon Paper Digest
 
-No strong matches today. Showing the best available 10 candidates.
-
 ## Top Highlights
 
-1. GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction
-Authors: Qianliang Wu, Yaqing Ding, Guangwei Gao, Weiping Ding, Jianjun Qian
-Link: http://arxiv.org/abs/2612.22227v1
+1. On Learning Rates and Convergence of Muon via Integral Quadratic Constraints
+Authors: Mohit Sinha
+Link: http://arxiv.org/abs/2612.21726v1
+Category: Muon Core
+Paper type: Theory + Experiment
+Relevance score: 17.0
+Abstract: How large a step can Muon take when training a neural network? We study two variants with Nesterov momentum ($0 < β< 1$) and five Newton-Schulz iterations per update. For losses bounded below with $L$-Lipschitz gradients, we bound the largest interval of constant learning rates for which the gradient tends to zero from every starting point with zero initial momentum. Accounting for the normalization before the Newton-Schulz iterations strictly enlarges the interval guaranteed by a sector bound. Yet for $β$ close to one, the iterates can approach a regular polygonal orbit even at rates below the threshold for local exponential stability on a quadratic of curvature $L$. At that threshold, we use an integral quadratic constraint (IQC) on successive gradients to prove local convergence for convex losses in this class that attain their minimum and satisfy the Polyak-Lojasiewicz inequality. After $k$ Muon updates, the loss gap is $O(k^{-2})$, and a scalar example attains this order. In a transformer, rescaling the query and key matrices can rule out a global Lipschitz bound on the gradient. How then should we choose the learning rate? Our line search uses the loss and gradient at both ends of a trial step to enforce an IQC that tracks how the gradient change affects the error in the moving average. If the loss is bounded below and its gradient is locally Lipschitz, the smallest gradient norm seen so far tends to zero and every finite accumulation point is stationary, even if the iterates are unbounded. For one bilinear classifier, every sufficiently small constant rate admits initial weights from which the gradient stays away from zero. From the same weights, however, the line search drives the loss to its infimum when each step is tested separately. To assess the cost of the search, we count the extra gradient evaluations in full-batch training of a small transformer.
+
+2. Shaping Gradient Feedback through Parameter Interventions for Language Model Pretraining
+Authors: Hanzhen Zhao, Anji Liu, Pan Zhou, Shuicheng Yan
+Link: http://arxiv.org/abs/2612.20176v1
+Category: Muon-Adjacent Theory+Experiments
+Paper type: Theory + Experiment
+Relevance score: 14.0
+Abstract: Language model pretraining requires learning predictive relationships beyond those already represented by the current parameters. We study how parameter geometry affects the corrective signals returned by subsequent batches. We introduce LIFT, an adaptive parameter intervention that couples spectral redistribution with bounded radial compensation after a base optimizer step. In a streaming model with two independently trained matrices and correlated inputs, we show that small interventions strengthen the next gradient's corrective projection per unit remaining error when covariance interference is controlled. This gain leads to a larger fractional error reduction after a joint SGD step on the next batch. Our analysis retains the change in the residual and the variability of the batch gradient. Moreover, it permits different recovery errors across responses. An initially zero response can benefit from the next update even when the intervention leaves its current prediction unchanged. We also establish immediate prediction benefits and compare finite sample test risk under a stable fitting map. In six C4 pretraining comparisons, LIFT lowers training and validation loss with Muon as the common base optimizer. The models include five dense configurations from 130M to 1.3B parameters and a MoE with 3.65B total and 1.10B active parameters per token.
+
+3. The Nature of Optimization in Deep Learning
+Authors: Yiheng Zhang, Kaiyan Zhao, Yiming Wang, Leong Hou U
+Link: http://arxiv.org/abs/2612.12284v5
+Category: Muon-Adjacent Theory
+Paper type: Theory
+Relevance score: 9.0
+Abstract: Consider a setting that isolates optimization dynamics from generalization and data distribution shifts. Classical optimization theory treats training as a local convergence problem near a stationary minimum. In this work, we argue and demonstrate that a defining regime of deep learning optimization is instead stability-constrained traversal: preserving net progress along a hidden, persistent descent path buried inside violent transverse canyon oscillations under a strict step budget. We formalize this principle as Output-Space Descent Shaping, seeking parameter updates that maximize a relative descent floor ($Z_{\mathrm{YH},φ}$) across all identifiable output directions. This formulation directly resolves the mechanism of Muon: under isotropic inputs at zero signal scale and identical step budgets, exact Muon emerges as the unique optimum, delivering a quantifiable descent speedup over normalized SGD even when the persistent downhill direction is unaligned with any singular axis and the singular basis rotates at every step. Lifting the isotropic-input assumption leads to a Sylvester equation whose unique solution defines a new optimizer family, YHO, unifying normalized SGD and exact Muon as its isotropic endpoints. YHO uses the input second moment to measure the RMS output motion induced by a weight step and to set the shared descent template. On a nonconvex 64-layer chain plateau, one frozen direction lowers actual loss at all 500 subsequent probe states at the original step size. In long matched continuations, the net-displacement lead from the shared checkpoint precedes the loss crossover. Our practical approximation, Fast YHO, lowers tail training loss at seven matched 1.34B checkpoints and leads Muon in every trailing 500-update window from step 1,747 onward in 4B training from initialization.
+
+4. One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning
+Authors: Hanzhen Zhao, Zhisheng Tao, Zhaochen Yu, Liqun Cao, Ah-Hwee Tan, Anji Liu
+Link: http://arxiv.org/abs/2612.20186v1
+Category: Muon-Adjacent Theory+Experiments
+Paper type: Theory + Experiment
+Relevance score: 8.5
+Abstract: Rotary positional embeddings (RoPE) assign different frequencies to two-dimensional query/key pairs, yet standard optimizers ignore this structure. We identify a potential RoPE-induced learning-rate mismatch: the same parameter-space turn can induce different positional steps across pairs, with sensitive pairs potentially limiting the stable global learning rate. We derive an analytic sensitivity for each pair and show that the same frequency-dependent structure appears in a RoPE-specific component of the local generalized Gauss--Newton geometry. Based on this, we propose Position-Aware Preconditioning (PA), which preserves the scale-changing part of a base-optimizer update and recalibrates only its turning part using RoPE information. PA requires no extra forward/backward pass or per-parameter optimizer state and retains first-order convergence guarantees for its gradient specialization. On C4 pretraining with 130M- and 350M-parameter LLaMA-style models, PA improves AdamW and Muon, reaching baseline training-loss levels with 13--27\% fewer optimizer updates.
+
+5. Orthogonal Looped Transformer
+Authors: Zijie Yu, Teng Long, Yue Song
+Link: http://arxiv.org/abs/2612.24410v1
 Category: Not Relevant
 Paper type: Experiment
-Relevance score: 6.5
-Abstract: Pretrained geometry transformers learn strong geometric priors for estimating camera poses and scene geometry from multiple images in a single forward pass. Can these same priors guide iterative refinement of the reconstruction? We introduce \textbf{GeoPilot}, which turns a frozen geometry transformer into a camera pose endpoint predictor. At each iteration, we use the current poses to transform local point maps into a common coordinate frame. We encode the resulting 3D coordinates as additional rotations in the positional encoding of cross-view attention. Given the images and this geometric feedback, the transformer predicts target poses. A separate sampler updates the current poses using these predictions. We analyze how geometric feedback and successive endpoint predictions affect pose refinement. We evaluate GeoPilot on camera pose estimation and multi-view reconstruction across multiple benchmarks. We test how Pi3 responds to changes in the input geometry and where to apply feedback in Pi3 and VGGT. With Pi3, we compare seven deterministic and stochastic samplers on uniform and nonuniform time grids and vary the number of predictor calls. Our experiments show that different sampling trajectories can lead to different endpoint predictions, even with the same input images and pretrained weights. These findings suggest that pretrained geometry transformers can serve as endpoint predictors for iterative reconstruction without additional training.
-
-2. AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models
-Authors: ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu, Qixiu Li
-Link: http://arxiv.org/abs/2612.21728v1
-Category: Not Relevant
-Paper type: Experiment
-Relevance score: 6.5
-Abstract: World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.
-
-3. KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents
-Authors: Wenhui Sun, Ming Zhao, Jianhua Lu
-Link: http://arxiv.org/abs/2612.22802v1
-Category: Not Relevant
-Paper type: Unclear
-Relevance score: 5.5
-Abstract: In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footprint, attention caches still grow with trajectory length, and training-free eviction heuristics often inflate model turns and tool calls even when final pass rate appears unchanged. We introduce KV-CHEESE, co-designing proactive learned KV eviction with a low-intrusion sparse serving runtime. A lightweight Dual-Delta controller tracks episode history and committed removals in constant-size recurrent memory, while the runtime preserves logical prefix reuse, continues decoding without re-prefill, and asynchronously reclaims freed physical slots. Across SWE-Bench Pro V2 while evicting roughly 60% of the KV cache, KV-CHEESE matches FULL-KV pass rate with modest trajectory overhead, avoiding most of the extra turns, tool calls, and context growth incurred by training-free eviction heuristics. In multi-turn serving, converting evicted KV directly into reusable capacity without re-prefill raises peak throughput by around 40% over an elastically pooled no-eviction baseline, nearly doubling FULL-KV peak throughput, and delivers nearly $3\times$ higher full-batch solved-task throughput than FULL-KV on Hard-51.
-
-4. SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems
-Authors: Loc Nguyen, Nguyen Khanh Long, Nguyen Tran Minh Nhat, Pham Vu Tuan Dat, Long Doan, Vu Gia Nam
-Link: http://arxiv.org/abs/2612.22716v1
-Category: Not Relevant
-Paper type: Experiment
-Relevance score: 5.5
-Abstract: Vehicle Routing Problems (VRPs) arise across many real-world constraint combinations. Recent neural combinatorial optimization approaches perform well on individual variants but often fail to generalize across unseen constraint combinations. We hypothesize that existing neural decoders entangle local feasibility signals (current vehicle state) with global structural signals (spatial organization of the instance), tying learned decisions to the training constraint set. We introduce SOLID (Slot-Oriented Learning with Instance Denoising), which separates these signals through a dual-pointer decoder with capped score-level gating. Node embeddings are compressed into routing-region representations via Slot Attention for global structure, paired with a node pointer for local feasibility. An auxiliary denoising objective regularizes the slots during training and is discarded at inference with no added cost. Across 16 VRP variants, including combinations unseen during training, SOLID consistently outperforms strong baselines, especially out-of-distribution. These results suggest that explicitly separating signals improves the generalization of neural routing models.
-
-5. HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification
-Authors: Kamalesh Panda, Adyasa Patnaik, Soumya Ranjan Nayak
-Link: http://arxiv.org/abs/2612.22376v1
-Category: Not Relevant
-Paper type: Experiment
-Relevance score: 5.5
-Abstract: Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral patterns present in multispectral data. We propose a hybrid, multi-branch architecture that addresses this limitation. A ResNet-50 convolutional network and a Swin-Tiny transformer jointly extract global features, which are fused into a joint representation. Three specialized branches process the input in parallel: a morphological branch captures structural patterns, a graph attention network models relationships among SLIC superpixels, and a learnable wavelet branch extracts frequency information. Each specialized branch output is modulated by an independent learned sigmoid gate before being combined with the global representation. Monte Carlo Dropout provides predictive uncertainty estimates, which are passed along with the combined features to a fuzzy classification layer with 32 rules and Gaussian, Sigmoid, and Triangular membership functions. Evaluated on the 13-band EuroSAT multispectral dataset, the proposed model achieves an overall accuracy of 98.42%. These results indicate the potential of combining complementary feature representations with uncertainty-aware classification for satellite image classification.
+Relevance score: 8.0
+Abstract: Looped Transformers increase computational depth by reusing the same layers, but inference cost grows with each additional loop. We introduce the Orthogonal Looped Transformer (OLT), which constrains each attention and MLP update to be orthogonal to the hidden state entering that branch. At matched training token budgets, OLT lowers validation perplexity at both 4 and 8 loops across four language model backbones (81M--330M parameters). At 8 loops, it also improves mean five-shot accuracy across 11 downstream tasks on every backbone. With just 4 loops, OLT achieves perplexity comparable to that of the 8-loop baseline while increasing decoding throughput by 65--67\%. Together, these results show that controlling the direction of residual updates can make each loop more effective.
 
 ## Additional Papers
 
-6. HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining | Not Relevant | Experiment | Score: 5.0 | http://arxiv.org/abs/2612.22742v1
-7. ScaleMore: Scaling Object Motion Representations for Robotic Manipulation | Not Relevant | Experiment | Score: 5.0 | http://arxiv.org/abs/2612.22658v1
-8. ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces | Not Relevant | Experiment | Score: 5.0 | http://arxiv.org/abs/2612.22649v1
-9. BCA: Bidirectional Causal Attention | Not Relevant | Unclear | Score: 5.0 | http://arxiv.org/abs/2612.22625v1
-10. DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving | Not Relevant | Experiment | Score: 5.0 | http://arxiv.org/abs/2612.22613v1
+6. Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters | Not Relevant | Unclear | Score: 7.5 | http://arxiv.org/abs/2612.24460v1
+7. Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry | Not Relevant | Experiment | Score: 7.0 | http://arxiv.org/abs/2612.25128v1
+8. NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks | Not Relevant | Theory + Experiment | Score: 5.5 | http://arxiv.org/abs/2612.25112v1
+9. Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models | Not Relevant | Theory | Score: 5.5 | http://arxiv.org/abs/2612.25092v1
+10. Estimating LLM Serving Latency Near and Beyond the Training Data | Not Relevant | Theory + Experiment | Score: 5.5 | http://arxiv.org/abs/2612.25078v1

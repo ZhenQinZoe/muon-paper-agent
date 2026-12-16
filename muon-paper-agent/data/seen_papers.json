@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-17T16:12:52.664917Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-18T16:13:16.238087Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-15T17:12:41.901154Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-16T17:06:51.560620Z"
     }
   ],
   "papers": {
@@ -12807,6 +12807,13 @@
       "relevance_score": 11.0,
       "title": "The Nature of Optimization in Deep Learning"
     },
+    "2612.12284v5": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-12-16T17:06:51.560599Z",
+      "link": "http://arxiv.org/abs/2612.12284v5",
+      "relevance_score": 9.0,
+      "title": "The Nature of Optimization in Deep Learning"
+    },
     "2612.12461v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-09T17:08:38.234072Z",
@@ -13206,6 +13213,27 @@
       "relevance_score": 4.5,
       "title": "Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding"
     },
+    "2612.20176v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-16T17:06:51.560596Z",
+      "link": "http://arxiv.org/abs/2612.20176v1",
+      "relevance_score": 14.0,
+      "title": "Shaping Gradient Feedback through Parameter Interventions for Language Model Pretraining"
+    },
+    "2612.20186v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-16T17:06:51.560602Z",
+      "link": "http://arxiv.org/abs/2612.20186v1",
+      "relevance_score": 8.5,
+      "title": "One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning"
+    },
+    "2612.21726v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-16T17:06:51.560587Z",
+      "link": "http://arxiv.org/abs/2612.21726v1",
+      "relevance_score": 17.0,
+      "title": "On Learning Rates and Convergence of Muon via Integral Quadratic Constraints"
+    },
     "2612.21728v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-15T17:12:41.901132Z",
@@ -13275,6 +13303,48 @@
       "link": "http://arxiv.org/abs/2612.22802v1",
       "relevance_score": 5.5,
       "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents"
+    },
+    "2612.24410v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-16T17:06:51.560605Z",
+      "link": "http://arxiv.org/abs/2612.24410v1",
+      "relevance_score": 8.0,
+      "title": "Orthogonal Looped Transformer"
+    },
+    "2612.24460v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-16T17:06:51.560607Z",
+      "link": "http://arxiv.org/abs/2612.24460v1",
+      "relevance_score": 7.5,
+      "title": "Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters"
+    },
+    "2612.25078v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-16T17:06:51.560618Z",
+      "link": "http://arxiv.org/abs/2612.25078v1",
+      "relevance_score": 5.5,
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data"
+    },
+    "2612.25092v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-16T17:06:51.560616Z",
+      "link": "http://arxiv.org/abs/2612.25092v1",
+      "relevance_score": 5.5,
+      "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
+    },
+    "2612.25112v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-16T17:06:51.560614Z",
+      "link": "http://arxiv.org/abs/2612.25112v1",
+      "relevance_score": 5.5,
+      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
+    },
+    "2612.25128v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-16T17:06:51.560610Z",
+      "link": "http://arxiv.org/abs/2612.25128v1",
+      "relevance_score": 7.0,
+      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry"
     }
   }
 }
