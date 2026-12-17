@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-18T16:13:16.238087Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-19T16:17:15.266674Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-16T17:06:51.560620Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-17T17:06:54.033889Z"
     }
   ],
   "papers": {
@@ -12170,6 +12170,13 @@
       "relevance_score": 4.5,
       "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning"
     },
+    "2611.35745v2": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-12-17T17:06:54.033875Z",
+      "link": "http://arxiv.org/abs/2611.35745v2",
+      "relevance_score": 6.0,
+      "title": "Gradient Orthogonalization: Optimality Thresholds and One-Step Gain Gaps"
+    },
     "2611.36889v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-11-30T17:08:11.917500Z",
@@ -13345,6 +13352,69 @@
       "link": "http://arxiv.org/abs/2612.25128v1",
       "relevance_score": 7.0,
       "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry"
+    },
+    "2612.25956v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-17T17:06:54.033858Z",
+      "link": "http://arxiv.org/abs/2612.25956v1",
+      "relevance_score": 9.5,
+      "title": "Fast-SAM3Dv2: 3Dfy Anything in Images Faster with High-Fidelity Reconstruction"
+    },
+    "2612.26075v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-17T17:06:54.033878Z",
+      "link": "http://arxiv.org/abs/2612.26075v1",
+      "relevance_score": 6.0,
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation"
+    },
+    "2612.26450v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-17T17:06:54.033869Z",
+      "link": "http://arxiv.org/abs/2612.26450v1",
+      "relevance_score": 7.5,
+      "title": "FedCAE: Curvature-Aware Evidence for Federated Multi-Label Recognition"
+    },
+    "2612.26477v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-17T17:06:54.033871Z",
+      "link": "http://arxiv.org/abs/2612.26477v1",
+      "relevance_score": 7.0,
+      "title": "Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals"
+    },
+    "2612.26913v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-17T17:06:54.033874Z",
+      "link": "http://arxiv.org/abs/2612.26913v1",
+      "relevance_score": 6.5,
+      "title": "Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies"
+    },
+    "2612.26977v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-17T17:06:54.033887Z",
+      "link": "http://arxiv.org/abs/2612.26977v1",
+      "relevance_score": 5.5,
+      "title": "PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination"
+    },
+    "2612.26978v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-17T17:06:54.033886Z",
+      "link": "http://arxiv.org/abs/2612.26978v1",
+      "relevance_score": 5.5,
+      "title": "Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation"
+    },
+    "2612.27171v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-17T17:06:54.033883Z",
+      "link": "http://arxiv.org/abs/2612.27171v1",
+      "relevance_score": 5.5,
+      "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance"
+    },
+    "2612.27229v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-17T17:06:54.033879Z",
+      "link": "http://arxiv.org/abs/2612.27229v1",
+      "relevance_score": 5.5,
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination"
     }
   }
 }
