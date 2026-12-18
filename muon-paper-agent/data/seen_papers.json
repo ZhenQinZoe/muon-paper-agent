@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-19T16:17:15.266674Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-20T16:16:29.206566Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-17T17:06:54.033889Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-18T17:07:09.077432Z"
     }
   ],
   "papers": {
@@ -13415,6 +13415,76 @@
       "link": "http://arxiv.org/abs/2612.27229v1",
       "relevance_score": 5.5,
       "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination"
+    },
+    "2612.27616v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-18T17:07:09.077383Z",
+      "link": "http://arxiv.org/abs/2612.27616v1",
+      "relevance_score": 8.5,
+      "title": "Online Subspace Tracking for Kronecker Preconditioners: Partial-Refresh SOAP and Low-Rank Coupled KL-Shampoo"
+    },
+    "2612.28623v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-18T17:07:09.077380Z",
+      "link": "http://arxiv.org/abs/2612.28623v1",
+      "relevance_score": 8.5,
+      "title": "Tangent Geometry Structures Fine-Tuning Forgetting"
+    },
+    "2612.28671v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-18T17:07:09.077394Z",
+      "link": "http://arxiv.org/abs/2612.28671v1",
+      "relevance_score": 6.0,
+      "title": "SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision"
+    },
+    "2612.28684v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-18T17:07:09.077369Z",
+      "link": "http://arxiv.org/abs/2612.28684v1",
+      "relevance_score": 17.5,
+      "title": "FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms"
+    },
+    "2612.28745v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-18T17:07:09.077391Z",
+      "link": "http://arxiv.org/abs/2612.28745v1",
+      "relevance_score": 6.0,
+      "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models"
+    },
+    "2612.29356v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-18T17:07:09.077388Z",
+      "link": "http://arxiv.org/abs/2612.29356v1",
+      "relevance_score": 6.0,
+      "title": "PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models"
+    },
+    "2612.29397v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-18T17:07:09.077430Z",
+      "link": "http://arxiv.org/abs/2612.29397v1",
+      "relevance_score": 5.5,
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration"
+    },
+    "2612.29429v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-18T17:07:09.077386Z",
+      "link": "http://arxiv.org/abs/2612.29429v1",
+      "relevance_score": 6.5,
+      "title": "Hybrid Analytic Differentiability for Physics Simulation"
+    },
+    "2612.29447v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-18T17:07:09.077428Z",
+      "link": "http://arxiv.org/abs/2612.29447v1",
+      "relevance_score": 5.5,
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"
+    },
+    "2612.29448v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-18T17:07:09.077399Z",
+      "link": "http://arxiv.org/abs/2612.29448v1",
+      "relevance_score": 5.5,
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking"
     }
   }
 }
