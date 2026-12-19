@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-20T16:16:29.206566Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-21T16:14:11.986078Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-18T17:07:09.077432Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-19T17:05:55.063185Z"
     }
   ],
   "papers": {
@@ -13451,12 +13451,75 @@
       "relevance_score": 6.0,
       "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models"
     },
+    "2612.28786v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063180Z",
+      "link": "http://arxiv.org/abs/2612.28786v1",
+      "relevance_score": 4.5,
+      "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay"
+    },
+    "2612.28920v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063176Z",
+      "link": "http://arxiv.org/abs/2612.28920v1",
+      "relevance_score": 4.5,
+      "title": "SC-KAN: Selective Conditional Injection for Pansharpening with Kolmogorov-Arnold Networks"
+    },
+    "2612.29121v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063184Z",
+      "link": "http://arxiv.org/abs/2612.29121v1",
+      "relevance_score": 4.0,
+      "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
+    },
+    "2612.29133v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063182Z",
+      "link": "http://arxiv.org/abs/2612.29133v1",
+      "relevance_score": 4.0,
+      "title": "Iditarod: What Makes a Good Distributed Trace Representation?"
+    },
+    "2612.29310v1": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-12-19T17:05:55.063172Z",
+      "link": "http://arxiv.org/abs/2612.29310v1",
+      "relevance_score": 5.0,
+      "title": "Optimal Transport, Signaling Structure and Global Bounds for Witsenhausen's Counterexample"
+    },
+    "2612.29311v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-19T17:05:55.063171Z",
+      "link": "http://arxiv.org/abs/2612.29311v1",
+      "relevance_score": 5.0,
+      "title": "ReAdam: Reformulating Adam for Low-bit Quantization"
+    },
+    "2612.29327v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063169Z",
+      "link": "http://arxiv.org/abs/2612.29327v1",
+      "relevance_score": 5.0,
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation"
+    },
+    "2612.29333v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063167Z",
+      "link": "http://arxiv.org/abs/2612.29333v1",
+      "relevance_score": 5.0,
+      "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming"
+    },
     "2612.29356v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-18T17:07:09.077388Z",
       "link": "http://arxiv.org/abs/2612.29356v1",
       "relevance_score": 6.0,
       "title": "PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models"
+    },
+    "2612.29391v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063158Z",
+      "link": "http://arxiv.org/abs/2612.29391v1",
+      "relevance_score": 5.0,
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning"
     },
     "2612.29397v1": {
       "category": "Not Relevant",
@@ -13485,6 +13548,13 @@
       "link": "http://arxiv.org/abs/2612.29448v1",
       "relevance_score": 5.5,
       "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking"
+    },
+    "2612.29449v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-19T17:05:55.063174Z",
+      "link": "http://arxiv.org/abs/2612.29449v1",
+      "relevance_score": 4.5,
+      "title": "AMoMo: The Future as a Query for World Motion Models"
     }
   }
 }
