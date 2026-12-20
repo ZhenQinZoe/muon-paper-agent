@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-21T16:14:11.986078Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-22T16:15:57.160159Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-19T17:05:55.063185Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-20T17:10:13.808577Z"
     }
   ],
   "papers": {
@@ -13423,12 +13423,47 @@
       "relevance_score": 8.5,
       "title": "Online Subspace Tracking for Kronecker Preconditioners: Partial-Refresh SOAP and Low-Rank Coupled KL-Shampoo"
     },
+    "2612.28530v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808576Z",
+      "link": "http://arxiv.org/abs/2612.28530v1",
+      "relevance_score": 4.0,
+      "title": "Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation"
+    },
+    "2612.28558v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808575Z",
+      "link": "http://arxiv.org/abs/2612.28558v1",
+      "relevance_score": 4.0,
+      "title": "Let It Go: Reliable Online Evolution of System Policies with Humans Out of the Loop"
+    },
+    "2612.28565v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808572Z",
+      "link": "http://arxiv.org/abs/2612.28565v1",
+      "relevance_score": 4.0,
+      "title": "SightLine: What a Vision-Language Model Reads From an Image Is Not What It Answers From"
+    },
     "2612.28623v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-18T17:07:09.077380Z",
       "link": "http://arxiv.org/abs/2612.28623v1",
       "relevance_score": 8.5,
       "title": "Tangent Geometry Structures Fine-Tuning Forgetting"
+    },
+    "2612.28628v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808568Z",
+      "link": "http://arxiv.org/abs/2612.28628v1",
+      "relevance_score": 4.0,
+      "title": "TRACE: Temporal Relevance Attribution for Clinical Explanations"
+    },
+    "2612.28669v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808567Z",
+      "link": "http://arxiv.org/abs/2612.28669v1",
+      "relevance_score": 4.0,
+      "title": "Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene"
     },
     "2612.28671v1": {
       "category": "Not Relevant",
@@ -13451,6 +13486,13 @@
       "relevance_score": 6.0,
       "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models"
     },
+    "2612.28783v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808565Z",
+      "link": "http://arxiv.org/abs/2612.28783v1",
+      "relevance_score": 4.0,
+      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs"
+    },
     "2612.28786v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-19T17:05:55.063180Z",
@@ -13458,12 +13500,40 @@
       "relevance_score": 4.5,
       "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay"
     },
+    "2612.28822v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808563Z",
+      "link": "http://arxiv.org/abs/2612.28822v1",
+      "relevance_score": 4.0,
+      "title": "ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting"
+    },
     "2612.28920v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-19T17:05:55.063176Z",
       "link": "http://arxiv.org/abs/2612.28920v1",
       "relevance_score": 4.5,
       "title": "SC-KAN: Selective Conditional Injection for Pansharpening with Kolmogorov-Arnold Networks"
+    },
+    "2612.28977v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808562Z",
+      "link": "http://arxiv.org/abs/2612.28977v1",
+      "relevance_score": 4.0,
+      "title": "Your Large Vision-Language Model Already Knows How to Localize Changes"
+    },
+    "2612.29053v1": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-12-20T17:10:13.808559Z",
+      "link": "http://arxiv.org/abs/2612.29053v1",
+      "relevance_score": 4.0,
+      "title": "NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization"
+    },
+    "2612.29115v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-20T17:10:13.808550Z",
+      "link": "http://arxiv.org/abs/2612.29115v1",
+      "relevance_score": 4.0,
+      "title": "From Relevance to Utility: Yuanbao Search for LLM Agents"
     },
     "2612.29121v1": {
       "category": "Not Relevant",
