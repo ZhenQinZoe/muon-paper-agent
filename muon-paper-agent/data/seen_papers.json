@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-22T16:15:57.160159Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-23T16:15:20.563786Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-20T17:10:13.808577Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-21T17:06:58.182330Z"
     }
   ],
   "papers": {
@@ -13311,6 +13311,13 @@
       "relevance_score": 5.5,
       "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents"
     },
+    "2612.24224v2": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-12-21T17:06:58.182300Z",
+      "link": "http://arxiv.org/abs/2612.24224v2",
+      "relevance_score": 12.0,
+      "title": "A Faster Algorithm and a Lower Bound for Computing Gram Matrices"
+    },
     "2612.24410v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-16T17:06:51.560605Z",
@@ -13625,6 +13632,69 @@
       "link": "http://arxiv.org/abs/2612.29449v1",
       "relevance_score": 4.5,
       "title": "AMoMo: The Future as a Query for World Motion Models"
+    },
+    "2612.30743v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-21T17:06:58.182317Z",
+      "link": "http://arxiv.org/abs/2612.30743v1",
+      "relevance_score": 7.5,
+      "title": "Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs"
+    },
+    "2612.30865v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-21T17:06:58.182329Z",
+      "link": "http://arxiv.org/abs/2612.30865v1",
+      "relevance_score": 5.5,
+      "title": "Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use"
+    },
+    "2612.30995v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-21T17:06:58.182315Z",
+      "link": "http://arxiv.org/abs/2612.30995v1",
+      "relevance_score": 7.5,
+      "title": "Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models"
+    },
+    "2612.31016v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-21T17:06:58.182312Z",
+      "link": "http://arxiv.org/abs/2612.31016v1",
+      "relevance_score": 11.0,
+      "title": "Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining"
+    },
+    "2612.31025v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-21T17:06:58.182321Z",
+      "link": "http://arxiv.org/abs/2612.31025v1",
+      "relevance_score": 6.0,
+      "title": "Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview"
+    },
+    "2612.31040v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-21T17:06:58.182328Z",
+      "link": "http://arxiv.org/abs/2612.31040v1",
+      "relevance_score": 5.5,
+      "title": "Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data"
+    },
+    "2612.31108v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-21T17:06:58.182319Z",
+      "link": "http://arxiv.org/abs/2612.31108v1",
+      "relevance_score": 6.5,
+      "title": "Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining"
+    },
+    "2612.31136v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-21T17:06:58.182310Z",
+      "link": "http://arxiv.org/abs/2612.31136v1",
+      "relevance_score": 11.0,
+      "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics"
+    },
+    "2612.31363v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-21T17:06:58.182325Z",
+      "link": "http://arxiv.org/abs/2612.31363v1",
+      "relevance_score": 5.5,
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction"
     }
   }
 }
