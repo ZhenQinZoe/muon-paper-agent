@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-24T16:12:46.396035Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-25T16:12:39.785228Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-22T17:07:13.527973Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-23T17:11:24.554949Z"
     }
   ],
   "papers": {
@@ -13765,6 +13765,76 @@
       "link": "http://arxiv.org/abs/2612.35338v1",
       "relevance_score": 7.0,
       "title": "Anticipating Domain Shifts via Geometry-Guided Functional Probing"
+    },
+    "2612.36231v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554947Z",
+      "link": "http://arxiv.org/abs/2612.36231v1",
+      "relevance_score": 6.5,
+      "title": "On the Geometry of Hierarchy: An Empirical Study in Vision and Language Transformers"
+    },
+    "2612.36259v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554945Z",
+      "link": "http://arxiv.org/abs/2612.36259v1",
+      "relevance_score": 6.5,
+      "title": "SyncTAP: Tracking Any Point from Unsynchronized Multi-View Videos"
+    },
+    "2612.36515v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554943Z",
+      "link": "http://arxiv.org/abs/2612.36515v1",
+      "relevance_score": 6.5,
+      "title": "Behavior-Aligned Causal Transformer for Real-Time Neural Population Decoding"
+    },
+    "2612.36709v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554932Z",
+      "link": "http://arxiv.org/abs/2612.36709v1",
+      "relevance_score": 7.0,
+      "title": "Function-Space Newton Methods for Neural-Network-Parametrized PDE-Constrained Optimization"
+    },
+    "2612.36836v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554939Z",
+      "link": "http://arxiv.org/abs/2612.36836v1",
+      "relevance_score": 6.5,
+      "title": "TempoWiMAE: Self-Supervised Spatiotemporal Representation Learning for Wireless Channels"
+    },
+    "2612.36944v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554937Z",
+      "link": "http://arxiv.org/abs/2612.36944v1",
+      "relevance_score": 6.5,
+      "title": "VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction"
+    },
+    "2612.37426v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554891Z",
+      "link": "http://arxiv.org/abs/2612.37426v1",
+      "relevance_score": 7.5,
+      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers"
+    },
+    "2612.37458v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-23T17:11:24.554930Z",
+      "link": "http://arxiv.org/abs/2612.37458v1",
+      "relevance_score": 7.0,
+      "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization"
+    },
+    "2612.37715v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554927Z",
+      "link": "http://arxiv.org/abs/2612.37715v1",
+      "relevance_score": 7.0,
+      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing"
+    },
+    "2612.37738v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-23T17:11:24.554935Z",
+      "link": "http://arxiv.org/abs/2612.37738v1",
+      "relevance_score": 6.5,
+      "title": "Ordered Action Transport for Generative Robot Policies"
     }
   }
 }
