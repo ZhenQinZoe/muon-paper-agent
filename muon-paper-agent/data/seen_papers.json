@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-25T16:12:39.785228Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-26T16:17:28.515096Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-23T17:11:24.554949Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-24T17:11:01.606671Z"
     }
   ],
   "papers": {
@@ -13835,6 +13835,76 @@
       "link": "http://arxiv.org/abs/2612.37738v1",
       "relevance_score": 6.5,
       "title": "Ordered Action Transport for Generative Robot Policies"
+    },
+    "2612.38495v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-24T17:11:01.606655Z",
+      "link": "http://arxiv.org/abs/2612.38495v1",
+      "relevance_score": 12.0,
+      "title": "Continual Learning Without Forgetting? An Empirical Study of Optimizer Choice"
+    },
+    "2612.38521v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-24T17:11:01.606669Z",
+      "link": "http://arxiv.org/abs/2612.38521v1",
+      "relevance_score": 6.5,
+      "title": "TailorSeg: Frequency, Scale, and Geometry Calibration for Open-Vocabulary Segmentation"
+    },
+    "2612.38684v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-24T17:11:01.606668Z",
+      "link": "http://arxiv.org/abs/2612.38684v1",
+      "relevance_score": 6.5,
+      "title": "4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences"
+    },
+    "2612.38926v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-24T17:11:01.606658Z",
+      "link": "http://arxiv.org/abs/2612.38926v1",
+      "relevance_score": 7.5,
+      "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations"
+    },
+    "2612.38975v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-24T17:11:01.606656Z",
+      "link": "http://arxiv.org/abs/2612.38975v1",
+      "relevance_score": 7.5,
+      "title": "OC-DOA: Lightweight CNN Framework Using Orthogonal Coefficient Supervision for High-Accuracy Off-grid DOA Estimation"
+    },
+    "2612.39476v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-24T17:11:01.606666Z",
+      "link": "http://arxiv.org/abs/2612.39476v1",
+      "relevance_score": 6.5,
+      "title": "Glassmaker: Reconstructing Complex Transparent Objects From Images"
+    },
+    "2612.39558v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-24T17:11:01.606653Z",
+      "link": "http://arxiv.org/abs/2612.39558v1",
+      "relevance_score": 16.5,
+      "title": "Trajectory-Adaptive Stopping Rules for Muon and its Variants"
+    },
+    "2612.39602v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-24T17:11:01.606662Z",
+      "link": "http://arxiv.org/abs/2612.39602v1",
+      "relevance_score": 7.0,
+      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning"
+    },
+    "2612.39658v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-24T17:11:01.606660Z",
+      "link": "http://arxiv.org/abs/2612.39658v1",
+      "relevance_score": 7.0,
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention"
+    },
+    "2612.39713v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-24T17:11:01.606643Z",
+      "link": "http://arxiv.org/abs/2612.39713v1",
+      "relevance_score": 19.0,
+      "title": "The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training"
     }
   }
 }
