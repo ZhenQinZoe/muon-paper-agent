@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-26T16:17:28.515096Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-27T16:12:24.084916Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-24T17:11:01.606671Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-25T17:07:05.510449Z"
     }
   ],
   "papers": {
@@ -7921,6 +7921,13 @@
       "relevance_score": 14.0,
       "title": "Convergence of Practical Muon"
     },
+    "2609.33152v2": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-25T17:07:05.510430Z",
+      "link": "http://arxiv.org/abs/2609.33152v2",
+      "relevance_score": 15.0,
+      "title": "Convergence of Practical Muon"
+    },
     "2609.33194v1": {
       "category": "Muon Core",
       "last_sent_at": "2026-09-29T16:16:54.766585Z",
@@ -13905,6 +13912,69 @@
       "link": "http://arxiv.org/abs/2612.39713v1",
       "relevance_score": 19.0,
       "title": "The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training"
+    },
+    "2612.40072v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-25T17:07:05.510438Z",
+      "link": "http://arxiv.org/abs/2612.40072v1",
+      "relevance_score": 6.5,
+      "title": "Greedy Learning to Optimize for PET Reconstruction"
+    },
+    "2612.40275v1": {
+      "category": "Muon-Adjacent Theory+Experiments",
+      "last_sent_at": "2026-12-25T17:07:05.510434Z",
+      "link": "http://arxiv.org/abs/2612.40275v1",
+      "relevance_score": 7.0,
+      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization"
+    },
+    "2612.40301v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-25T17:07:05.510436Z",
+      "link": "http://arxiv.org/abs/2612.40301v1",
+      "relevance_score": 6.5,
+      "title": "Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection"
+    },
+    "2612.40446v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-25T17:07:05.510420Z",
+      "link": "http://arxiv.org/abs/2612.40446v1",
+      "relevance_score": 21.5,
+      "title": "Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization"
+    },
+    "2612.41307v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-25T17:07:05.510440Z",
+      "link": "http://arxiv.org/abs/2612.41307v1",
+      "relevance_score": 6.0,
+      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion"
+    },
+    "2612.41337v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-25T17:07:05.510432Z",
+      "link": "http://arxiv.org/abs/2612.41337v1",
+      "relevance_score": 11.0,
+      "title": "Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC"
+    },
+    "2612.41428v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-25T17:07:05.510448Z",
+      "link": "http://arxiv.org/abs/2612.41428v1",
+      "relevance_score": 5.5,
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
+    },
+    "2612.41432v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-25T17:07:05.510446Z",
+      "link": "http://arxiv.org/abs/2612.41432v1",
+      "relevance_score": 5.5,
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+    },
+    "2612.41437v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-25T17:07:05.510444Z",
+      "link": "http://arxiv.org/abs/2612.41437v1",
+      "relevance_score": 5.5,
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
     }
   }
 }
