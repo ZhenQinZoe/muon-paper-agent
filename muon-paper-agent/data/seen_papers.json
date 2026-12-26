@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-27T16:12:24.084916Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-28T16:11:43.139783Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-25T17:07:05.510449Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-26T17:06:20.787378Z"
     }
   ],
   "papers": {
@@ -13941,6 +13941,55 @@
       "relevance_score": 21.5,
       "title": "Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization"
     },
+    "2612.41057v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787375Z",
+      "link": "http://arxiv.org/abs/2612.41057v1",
+      "relevance_score": 4.0,
+      "title": "Nesterov Policy Optimization"
+    },
+    "2612.41068v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787374Z",
+      "link": "http://arxiv.org/abs/2612.41068v1",
+      "relevance_score": 4.0,
+      "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation"
+    },
+    "2612.41157v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787371Z",
+      "link": "http://arxiv.org/abs/2612.41157v1",
+      "relevance_score": 4.0,
+      "title": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable Student Orientation Prediction"
+    },
+    "2612.41241v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787367Z",
+      "link": "http://arxiv.org/abs/2612.41241v1",
+      "relevance_score": 4.0,
+      "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization"
+    },
+    "2612.41245v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787365Z",
+      "link": "http://arxiv.org/abs/2612.41245v1",
+      "relevance_score": 4.0,
+      "title": "Reversing the Matthew Split in KV Retention"
+    },
+    "2612.41284v1": {
+      "category": "Muon-Adjacent Theory",
+      "last_sent_at": "2026-12-26T17:06:20.787364Z",
+      "link": "http://arxiv.org/abs/2612.41284v1",
+      "relevance_score": 4.5,
+      "title": "AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion"
+    },
+    "2612.41298v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787361Z",
+      "link": "http://arxiv.org/abs/2612.41298v1",
+      "relevance_score": 4.5,
+      "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning"
+    },
     "2612.41307v1": {
       "category": "Not Relevant",
       "last_sent_at": "2026-12-25T17:07:05.510440Z",
@@ -13954,6 +14003,27 @@
       "link": "http://arxiv.org/abs/2612.41337v1",
       "relevance_score": 11.0,
       "title": "Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC"
+    },
+    "2612.41351v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787360Z",
+      "link": "http://arxiv.org/abs/2612.41351v1",
+      "relevance_score": 5.0,
+      "title": "Allo3DLM: Video-Free Motion Captioning in the Context of Environment"
+    },
+    "2612.41368v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787358Z",
+      "link": "http://arxiv.org/abs/2612.41368v1",
+      "relevance_score": 5.0,
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
+    },
+    "2612.41409v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-26T17:06:20.787350Z",
+      "link": "http://arxiv.org/abs/2612.41409v1",
+      "relevance_score": 5.0,
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos"
     },
     "2612.41428v1": {
       "category": "Not Relevant",
