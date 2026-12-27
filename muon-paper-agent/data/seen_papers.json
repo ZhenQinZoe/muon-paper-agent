@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-28T16:11:43.139783Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-29T16:12:40.044223Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-26T17:06:20.787378Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-27T17:06:30.100545Z"
     }
   ],
   "papers": {
@@ -13934,12 +13934,82 @@
       "relevance_score": 6.5,
       "title": "Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection"
     },
+    "2612.40324v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100543Z",
+      "link": "http://arxiv.org/abs/2612.40324v1",
+      "relevance_score": 4.0,
+      "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention"
+    },
+    "2612.40377v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100541Z",
+      "link": "http://arxiv.org/abs/2612.40377v1",
+      "relevance_score": 4.0,
+      "title": "Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models"
+    },
     "2612.40446v1": {
       "category": "Muon Core",
       "last_sent_at": "2026-12-25T17:07:05.510420Z",
       "link": "http://arxiv.org/abs/2612.40446v1",
       "relevance_score": 21.5,
       "title": "Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization"
+    },
+    "2612.40521v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100539Z",
+      "link": "http://arxiv.org/abs/2612.40521v1",
+      "relevance_score": 4.0,
+      "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs"
+    },
+    "2612.40613v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100534Z",
+      "link": "http://arxiv.org/abs/2612.40613v1",
+      "relevance_score": 4.0,
+      "title": "Certifying Multiple Instance Learning under Sparse Attention Score Perturbations"
+    },
+    "2612.40642v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100533Z",
+      "link": "http://arxiv.org/abs/2612.40642v1",
+      "relevance_score": 4.0,
+      "title": "eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs"
+    },
+    "2612.40646v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100531Z",
+      "link": "http://arxiv.org/abs/2612.40646v1",
+      "relevance_score": 4.0,
+      "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing"
+    },
+    "2612.40684v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100529Z",
+      "link": "http://arxiv.org/abs/2612.40684v1",
+      "relevance_score": 4.0,
+      "title": "EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation"
+    },
+    "2612.40687v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100527Z",
+      "link": "http://arxiv.org/abs/2612.40687v1",
+      "relevance_score": 4.0,
+      "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting"
+    },
+    "2612.40731v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100524Z",
+      "link": "http://arxiv.org/abs/2612.40731v1",
+      "relevance_score": 4.0,
+      "title": "Does Sparse Attention Fail the Heads That Copy?"
+    },
+    "2612.40826v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-27T17:06:30.100516Z",
+      "link": "http://arxiv.org/abs/2612.40826v1",
+      "relevance_score": 4.0,
+      "title": "PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training"
     },
     "2612.41057v1": {
       "category": "Not Relevant",
