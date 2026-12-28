@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-29T16:12:40.044223Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-10-30T16:10:40.126036Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-27T17:06:30.100545Z"
+    },
+    {
+      "paper_count": 5,
+      "sent_at": "2026-12-28T17:10:29.975853Z"
     }
   ],
   "papers": {
@@ -14046,6 +14046,13 @@
       "relevance_score": 4.0,
       "title": "Reversing the Matthew Split in KV Retention"
     },
+    "2612.41283v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-28T17:10:29.975851Z",
+      "link": "http://arxiv.org/abs/2612.41283v1",
+      "relevance_score": 2.0,
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models"
+    },
     "2612.41284v1": {
       "category": "Muon-Adjacent Theory",
       "last_sent_at": "2026-12-26T17:06:20.787364Z",
@@ -14066,6 +14073,20 @@
       "link": "http://arxiv.org/abs/2612.41307v1",
       "relevance_score": 6.0,
       "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion"
+    },
+    "2612.41318v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-28T17:10:29.975849Z",
+      "link": "http://arxiv.org/abs/2612.41318v1",
+      "relevance_score": 2.0,
+      "title": "A Progressively Compensated Linear Indexer for Sparse Attention"
+    },
+    "2612.41333v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-28T17:10:29.975847Z",
+      "link": "http://arxiv.org/abs/2612.41333v1",
+      "relevance_score": 2.0,
+      "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music"
     },
     "2612.41337v1": {
       "category": "Not Relevant",
@@ -14115,6 +14136,20 @@
       "link": "http://arxiv.org/abs/2612.41437v1",
       "relevance_score": 5.5,
       "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
+    },
+    "2612.41447v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-28T17:10:29.975844Z",
+      "link": "http://arxiv.org/abs/2612.41447v1",
+      "relevance_score": 2.0,
+      "title": "Strongly Language-Centric Causal World Models"
+    },
+    "2612.41453v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-28T17:10:29.975834Z",
+      "link": "http://arxiv.org/abs/2612.41453v1",
+      "relevance_score": 2.0,
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning"
     }
   }
 }
