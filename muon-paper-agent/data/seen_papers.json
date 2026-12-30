@@ -2,10 +2,6 @@
   "history": [
     {
       "paper_count": 10,
-      "sent_at": "2026-10-31T16:08:10.376810Z"
-    },
-    {
-      "paper_count": 10,
       "sent_at": "2026-11-01T17:06:56.346045Z"
     },
     {
@@ -239,6 +235,10 @@
     {
       "paper_count": 10,
       "sent_at": "2026-12-29T17:07:33.693745Z"
+    },
+    {
+      "paper_count": 10,
+      "sent_at": "2026-12-30T19:39:46.503040Z"
     }
   ],
   "papers": {
@@ -8397,6 +8397,13 @@
       "relevance_score": 19.5,
       "title": "Training-Loss Guarantees for Muon with Finite-Step Newton--Schulz Orthogonalization"
     },
+    "2610.03306v3": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-30T19:39:46.503007Z",
+      "link": "http://arxiv.org/abs/2610.03306v3",
+      "relevance_score": 20.5,
+      "title": "Training-Loss Guarantees for Muon with Finite-Step Newton--Schulz Orthogonalization"
+    },
     "2610.03432v1": {
       "category": "Muon-Adjacent Theory+Experiments",
       "last_sent_at": "2026-10-05T16:16:56.345892Z",
@@ -14220,6 +14227,69 @@
       "link": "http://arxiv.org/abs/2612.45376v1",
       "relevance_score": 11.5,
       "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded"
+    },
+    "2612.45397v1": {
+      "category": "Muon-Adjacent Experiments",
+      "last_sent_at": "2026-12-30T19:39:46.503025Z",
+      "link": "http://arxiv.org/abs/2612.45397v1",
+      "relevance_score": 12.0,
+      "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models"
+    },
+    "2612.46266v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-30T19:39:46.503022Z",
+      "link": "http://arxiv.org/abs/2612.46266v1",
+      "relevance_score": 12.5,
+      "title": "A Square Law for Directional Curvature in Deep Linear Networks"
+    },
+    "2612.46356v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-30T19:39:46.503021Z",
+      "link": "http://arxiv.org/abs/2612.46356v1",
+      "relevance_score": 15.0,
+      "title": "Demystifying Maximum Attention-Logit Dynamics in Muon Training"
+    },
+    "2612.46472v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-30T19:39:46.503033Z",
+      "link": "http://arxiv.org/abs/2612.46472v1",
+      "relevance_score": 5.5,
+      "title": "Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning"
+    },
+    "2612.46551v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-30T19:39:46.503028Z",
+      "link": "http://arxiv.org/abs/2612.46551v1",
+      "relevance_score": 6.0,
+      "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs"
+    },
+    "2612.46737v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-30T19:39:46.503027Z",
+      "link": "http://arxiv.org/abs/2612.46737v1",
+      "relevance_score": 6.0,
+      "title": "Sensing Privacy in ISAC: A General Design Framework Based on Misspecified CRB"
+    },
+    "2612.47085v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-30T19:39:46.503038Z",
+      "link": "http://arxiv.org/abs/2612.47085v1",
+      "relevance_score": 5.0,
+      "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers"
+    },
+    "2612.47121v1": {
+      "category": "Not Relevant",
+      "last_sent_at": "2026-12-30T19:39:46.503036Z",
+      "link": "http://arxiv.org/abs/2612.47121v1",
+      "relevance_score": 5.0,
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models"
+    },
+    "2612.47176v1": {
+      "category": "Muon Core",
+      "last_sent_at": "2026-12-30T19:39:46.503018Z",
+      "link": "http://arxiv.org/abs/2612.47176v1",
+      "relevance_score": 19.5,
+      "title": "Toner: Improving Muon and AdamW with Input Geometry"
     }
   }
 }
